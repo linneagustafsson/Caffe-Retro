@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+/*font-family: "Poiret One", sans-serif;*/
+a,
+h1,
+h2 {
+  font-family: "Spirax", sans-serif;
+}
+p {
+  color: antiquewhite;
+  font-family: "Poiret One", sans-serif;
+  font-size: 1.2rem;
+}
+h1,
+h2 {
+  color: darkred;
+  font-size: 7rem;
+}
+
+.header {
+  background-color: rgba(0, 0, 0, 0.804);
+  padding: 1rem;
+  width: 100%;
+
+  display: flex;
+  gap: 4rem;
+  justify-content: center;
+
+  position: fixed;
+  top: 0;
+  z-index: 1;
+}
+
+.header .link {
+  color: antiquewhite;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+.section {
+  background-position: center;
+  background-size: cover;
+  border-bottom: 1rem solid darkred;
+  box-sizing: content-box;
+  height: 100vh;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.section#hot {
+  background-image: url(./assets/hot.jpg);
+}
+.section#juicy {
+  background-image: url(/assets/juicy.jpg);
+}
+.section#cozy {
+  background-image: url(/assets/cozy.jpg);
+}
+
+.red,
+.black {
+  width: 700px;
+  padding-block: 1.5rem;
+}
+.red {
+  background-color: rgba(139, 0, 0, 0.74);
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.red.top {
+  right: 6rem;
+}
+.red.bottom {
+  left: 6rem;
+}
+.black.box {
+  background-color: rgba(0, 0, 0, 0.753);
+  padding-inline: 4rem;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+@media screen and (max-width: 768px) {
+  .box.red {
+    position: static;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .header {
+    gap: 2rem;
+  }
+
+  .box {
+    width: 100%;
+  }
+
+  .box.red,
+  .box.black {
+    padding-inline: 1rem;
+  }
+
+  .box.red.bottom {
+    display: none;
+  }
+
+  .section {
+    padding-inline: 2rem;
+  }
+}
